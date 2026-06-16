@@ -1,0 +1,1531 @@
+Date,Product,Quantity,Price
+2025-03-01,Basmati Rice 5kg,30,170
+2025-03-01,Wheat Flour 10kg,23,460
+2025-03-01,Sugar 1kg,11,28
+2025-03-01,Sunflower Oil 1L,28,35
+2025-03-01,Milk 500ml,3,34
+2025-03-01,Butter 200g,19,110
+2025-03-01,Cheese 200g,25,180
+2025-03-01,Curd 500g,23,130
+2025-03-01,Tea 250g,42,142
+2025-03-01,Coffee 200g,43,98
+2025-03-01,Eggs (12),25,94
+2025-03-01,Bread,19,35
+2025-03-01,Bun Pack,21,35
+2025-03-01,Tomato Ketchup,23,40
+2025-03-01,Salt 1kg,26,47
+2025-03-01,Poha 1kg,24,18
+2025-03-01,Cornflakes 500g,30,10
+2025-03-01,Atta 5kg,34,170
+2025-03-01,Dal 1kg,3,41
+2025-03-01,Chana 1kg,38,142
+2025-03-01,Rajma 1kg,16,98
+2025-03-01,Soap,15,72
+2025-03-01,Shampoo,18,120
+2025-03-01,Toothpaste,24,32
+2025-03-01,Toothbrush,34,41
+2025-03-01,Facewash,10,120
+2025-03-01,Detergent,58,120
+2025-03-01,Phenyl,39,92
+2025-03-01,Room Freshener,33,120
+2025-03-01,Biscuits,27,53
+2025-03-01,Namkeen,31,35
+2025-03-01,Maggie Noodles,25,35
+2025-03-01,Chips Packet,34,14
+2025-03-01,Juice 1L,18,45
+2025-03-01,Cold Drink 1.25L,29,45
+2025-03-01,Peanut Butter 340g,3,60
+2025-03-01,Chocolates Bar,31,35
+2025-03-01,Ice Cream 500ml,35,35
+2025-03-01,Paneer 200g,14,90
+2025-03-01,Mushroom pack,21,22
+2025-03-01,Green Peas 500g,6,50
+2025-03-01,Onion 1kg,38,50
+2025-03-01,Potato 1kg,39,60
+2025-03-01,Tomato 1kg,39,110
+2025-03-01,Cauliflower,24,90
+2025-03-01,Carrot 1kg,37,50
+2025-03-01,Apple 1kg,36,32
+2025-03-01,Banana Dozen,34,50
+2025-03-01,Orange 1kg,24,22
+2025-03-01,Pineapple,43,50
+2025-03-01,Papaya 1kg,20,90
+2025-03-02,Basmati Rice 5kg,24,170
+2025-03-02,Wheat Flour 10kg,26,460
+2025-03-02,Sugar 1kg,21,47
+2025-03-02,Sunflower Oil 1L,35,142
+2025-03-02,Milk 500ml,25,34
+2025-03-02,Butter 200g,15,110
+2025-03-02,Cheese 200g,33,110
+2025-03-02,Curd 500g,15,130
+2025-03-02,Tea 250g,18,41
+2025-03-02,Coffee 200g,31,98
+2025-03-02,Eggs (12),38,88
+2025-03-02,Bread,20,38
+2025-03-02,Bun Pack,34,27
+2025-03-02,Tomato Ketchup,16,22
+2025-03-02,Salt 1kg,21,28
+2025-03-02,Poha 1kg,40,10
+2025-03-02,Cornflakes 500g,21,18
+2025-03-02,Atta 5kg,25,380
+2025-03-02,Dal 1kg,22,142
+2025-03-02,Chana 1kg,11,35
+2025-03-02,Rajma 1kg,35,31
+2025-03-02,Soap,17,44
+2025-03-02,Shampoo,23,72
+2025-03-02,Toothpaste,34,56
+2025-03-02,Toothbrush,12,31
+2025-03-02,Facewash,19,32
+2025-03-02,Detergent,23,32
+2025-03-02,Phenyl,18,72
+2025-03-02,Room Freshener,19,44
+2025-03-02,Biscuits,38,18
+2025-03-02,Namkeen,34,10
+2025-03-02,Maggie Noodles,15,25
+2025-03-02,Chips Packet,41,14
+2025-03-02,Juice 1L,32,45
+2025-03-02,Cold Drink 1.25L,51,45
+2025-03-02,Peanut Butter 340g,13,60
+2025-03-02,Chocolates Bar,18,35
+2025-03-02,Ice Cream 500ml,45,35
+2025-03-02,Paneer 200g,35,130
+2025-03-02,Mushroom pack,6,50
+2025-03-02,Green Peas 500g,25,60
+2025-03-02,Onion 1kg,23,50
+2025-03-02,Potato 1kg,32,32
+2025-03-02,Tomato 1kg,30,22
+2025-03-02,Cauliflower,36,22
+2025-03-02,Carrot 1kg,27,32
+2025-03-02,Apple 1kg,7,40
+2025-03-02,Banana Dozen,17,22
+2025-03-02,Orange 1kg,18,60
+2025-03-02,Pineapple,5,110
+2025-03-02,Papaya 1kg,27,60
+2025-03-03,Basmati Rice 5kg,37,170
+2025-03-03,Wheat Flour 10kg,26,380
+2025-03-03,Sugar 1kg,36,62
+2025-03-03,Sunflower Oil 1L,12,35
+2025-03-03,Milk 500ml,21,27
+2025-03-03,Butter 200g,37,110
+2025-03-03,Cheese 200g,32,180
+2025-03-03,Curd 500g,38,90
+2025-03-03,Tea 250g,31,31
+2025-03-03,Coffee 200g,23,142
+2025-03-03,Eggs (12),13,88
+2025-03-03,Bread,11,35
+2025-03-03,Bun Pack,26,27
+2025-03-03,Tomato Ketchup,24,60
+2025-03-03,Salt 1kg,15,62
+2025-03-03,Poha 1kg,11,53
+2025-03-03,Cornflakes 500g,13,25
+2025-03-03,Atta 5kg,38,170
+2025-03-03,Dal 1kg,8,142
+2025-03-03,Chana 1kg,15,35
+2025-03-03,Rajma 1kg,28,41
+2025-03-03,Soap,34,92
+2025-03-03,Shampoo,57,32
+2025-03-03,Toothpaste,26,92
+2025-03-03,Toothbrush,24,98
+2025-03-03,Facewash,6,56
+2025-03-03,Detergent,24,120
+2025-03-03,Phenyl,27,92
+2025-03-03,Room Freshener,28,92
+2025-03-03,Biscuits,31,35
+2025-03-03,Namkeen,30,18
+2025-03-03,Maggie Noodles,24,25
+2025-03-03,Chips Packet,19,35
+2025-03-03,Juice 1L,34,60
+2025-03-03,Cold Drink 1.25L,23,48
+2025-03-03,Peanut Butter 340g,4,60
+2025-03-03,Chocolates Bar,38,35
+2025-03-03,Ice Cream 500ml,20,41
+2025-03-03,Paneer 200g,25,130
+2025-03-03,Mushroom pack,11,32
+2025-03-03,Green Peas 500g,35,40
+2025-03-03,Onion 1kg,37,110
+2025-03-03,Potato 1kg,8,50
+2025-03-03,Tomato 1kg,13,32
+2025-03-03,Cauliflower,28,90
+2025-03-03,Carrot 1kg,28,60
+2025-03-03,Apple 1kg,31,90
+2025-03-03,Banana Dozen,71,60
+2025-03-03,Orange 1kg,40,110
+2025-03-03,Pineapple,36,60
+2025-03-03,Papaya 1kg,6,50
+2025-03-04,Basmati Rice 5kg,49,350
+2025-03-04,Wheat Flour 10kg,14,350
+2025-03-04,Sugar 1kg,19,47
+2025-03-04,Sunflower Oil 1L,26,31
+2025-03-04,Milk 500ml,26,30
+2025-03-04,Butter 200g,19,110
+2025-03-04,Cheese 200g,38,110
+2025-03-04,Curd 500g,43,130
+2025-03-04,Tea 250g,26,98
+2025-03-04,Coffee 200g,16,142
+2025-03-04,Eggs (12),27,88
+2025-03-04,Bread,50,27
+2025-03-04,Bun Pack,32,35
+2025-03-04,Tomato Ketchup,3,22
+2025-03-04,Salt 1kg,27,62
+2025-03-04,Poha 1kg,19,53
+2025-03-04,Cornflakes 500g,4,14
+2025-03-04,Atta 5kg,31,380
+2025-03-04,Dal 1kg,35,31
+2025-03-04,Chana 1kg,20,41
+2025-03-04,Rajma 1kg,21,31
+2025-03-04,Soap,9,92
+2025-03-04,Shampoo,36,92
+2025-03-04,Toothpaste,9,72
+2025-03-04,Toothbrush,47,41
+2025-03-04,Facewash,40,32
+2025-03-04,Detergent,16,92
+2025-03-04,Phenyl,22,44
+2025-03-04,Room Freshener,47,44
+2025-03-04,Biscuits,3,10
+2025-03-04,Namkeen,12,40
+2025-03-04,Maggie Noodles,3,14
+2025-03-04,Chips Packet,9,40
+2025-03-04,Juice 1L,19,60
+2025-03-04,Cold Drink 1.25L,26,48
+2025-03-04,Peanut Butter 340g,25,60
+2025-03-04,Chocolates Bar,53,142
+2025-03-04,Ice Cream 500ml,36,41
+2025-03-04,Paneer 200g,43,90
+2025-03-04,Mushroom pack,29,60
+2025-03-04,Green Peas 500g,36,60
+2025-03-04,Onion 1kg,44,22
+2025-03-04,Potato 1kg,10,90
+2025-03-04,Tomato 1kg,33,40
+2025-03-04,Cauliflower,25,22
+2025-03-04,Carrot 1kg,28,22
+2025-03-04,Apple 1kg,17,32
+2025-03-04,Banana Dozen,35,32
+2025-03-04,Orange 1kg,19,110
+2025-03-04,Pineapple,17,60
+2025-03-04,Papaya 1kg,35,32
+2025-03-05,Basmati Rice 5kg,36,380
+2025-03-05,Wheat Flour 10kg,42,460
+2025-03-05,Sugar 1kg,34,47
+2025-03-05,Sunflower Oil 1L,32,98
+2025-03-05,Milk 500ml,31,34
+2025-03-05,Butter 200g,16,60
+2025-03-05,Cheese 200g,17,110
+2025-03-05,Curd 500g,29,90
+2025-03-05,Tea 250g,37,142
+2025-03-05,Coffee 200g,27,98
+2025-03-05,Eggs (12),43,79
+2025-03-05,Bread,19,38
+2025-03-05,Bun Pack,40,35
+2025-03-05,Tomato Ketchup,25,90
+2025-03-05,Salt 1kg,22,62
+2025-03-05,Poha 1kg,35,35
+2025-03-05,Cornflakes 500g,28,25
+2025-03-05,Atta 5kg,23,170
+2025-03-05,Dal 1kg,14,142
+2025-03-05,Chana 1kg,24,35
+2025-03-05,Rajma 1kg,38,142
+2025-03-05,Soap,50,72
+2025-03-05,Shampoo,46,72
+2025-03-05,Toothpaste,29,32
+2025-03-05,Toothbrush,32,142
+2025-03-05,Facewash,41,120
+2025-03-05,Detergent,27,44
+2025-03-05,Phenyl,18,32
+2025-03-05,Room Freshener,31,92
+2025-03-05,Biscuits,35,35
+2025-03-05,Namkeen,7,25
+2025-03-05,Maggie Noodles,8,10
+2025-03-05,Chips Packet,17,53
+2025-03-05,Juice 1L,41,60
+2025-03-05,Cold Drink 1.25L,28,60
+2025-03-05,Peanut Butter 340g,42,110
+2025-03-05,Chocolates Bar,21,98
+2025-03-05,Ice Cream 500ml,24,41
+2025-03-05,Paneer 200g,35,90
+2025-03-05,Mushroom pack,34,22
+2025-03-05,Green Peas 500g,35,60
+2025-03-05,Onion 1kg,38,110
+2025-03-05,Potato 1kg,18,22
+2025-03-05,Tomato 1kg,3,22
+2025-03-05,Cauliflower,27,90
+2025-03-05,Carrot 1kg,25,60
+2025-03-05,Apple 1kg,30,32
+2025-03-05,Banana Dozen,25,50
+2025-03-05,Orange 1kg,42,50
+2025-03-05,Pineapple,36,22
+2025-03-05,Papaya 1kg,39,50
+2025-03-06,Basmati Rice 5kg,46,380
+2025-03-06,Wheat Flour 10kg,23,460
+2025-03-06,Sugar 1kg,17,62
+2025-03-06,Sunflower Oil 1L,13,98
+2025-03-06,Milk 500ml,19,30
+2025-03-06,Butter 200g,8,110
+2025-03-06,Cheese 200g,18,180
+2025-03-06,Curd 500g,9,90
+2025-03-06,Tea 250g,15,31
+2025-03-06,Coffee 200g,17,142
+2025-03-06,Eggs (12),5,79
+2025-03-06,Bread,23,27
+2025-03-06,Bun Pack,32,38
+2025-03-06,Tomato Ketchup,26,90
+2025-03-06,Salt 1kg,37,28
+2025-03-06,Poha 1kg,41,14
+2025-03-06,Cornflakes 500g,19,53
+2025-03-06,Atta 5kg,28,170
+2025-03-06,Dal 1kg,11,31
+2025-03-06,Chana 1kg,23,35
+2025-03-06,Rajma 1kg,39,31
+2025-03-06,Soap,29,92
+2025-03-06,Shampoo,47,120
+2025-03-06,Toothpaste,26,92
+2025-03-06,Toothbrush,34,142
+2025-03-06,Facewash,17,92
+2025-03-06,Detergent,41,120
+2025-03-06,Phenyl,17,92
+2025-03-06,Room Freshener,15,92
+2025-03-06,Biscuits,28,14
+2025-03-06,Namkeen,21,25
+2025-03-06,Maggie Noodles,3,18
+2025-03-06,Chips Packet,21,18
+2025-03-06,Juice 1L,36,45
+2025-03-06,Cold Drink 1.25L,18,48
+2025-03-06,Peanut Butter 340g,22,110
+2025-03-06,Chocolates Bar,36,142
+2025-03-06,Ice Cream 500ml,42,35
+2025-03-06,Paneer 200g,35,90
+2025-03-06,Mushroom pack,37,110
+2025-03-06,Green Peas 500g,3,50
+2025-03-06,Onion 1kg,35,60
+2025-03-06,Potato 1kg,23,22
+2025-03-06,Tomato 1kg,43,60
+2025-03-06,Cauliflower,25,110
+2025-03-06,Carrot 1kg,36,90
+2025-03-06,Apple 1kg,28,90
+2025-03-06,Banana Dozen,4,90
+2025-03-06,Orange 1kg,24,32
+2025-03-06,Pineapple,6,110
+2025-03-06,Papaya 1kg,39,40
+2025-03-07,Basmati Rice 5kg,3,170
+2025-03-07,Wheat Flour 10kg,35,380
+2025-03-07,Sugar 1kg,53,28
+2025-03-07,Sunflower Oil 1L,11,98
+2025-03-07,Milk 500ml,18,34
+2025-03-07,Butter 200g,12,110
+2025-03-07,Cheese 200g,49,180
+2025-03-07,Curd 500g,21,90
+2025-03-07,Tea 250g,18,142
+2025-03-07,Coffee 200g,15,142
+2025-03-07,Eggs (12),45,88
+2025-03-07,Bread,53,35
+2025-03-07,Bun Pack,25,27
+2025-03-07,Tomato Ketchup,3,40
+2025-03-07,Salt 1kg,16,57
+2025-03-07,Poha 1kg,27,18
+2025-03-07,Cornflakes 500g,35,10
+2025-03-07,Atta 5kg,17,170
+2025-03-07,Dal 1kg,18,41
+2025-03-07,Chana 1kg,18,98
+2025-03-07,Rajma 1kg,17,142
+2025-03-07,Soap,3,44
+2025-03-07,Shampoo,31,120
+2025-03-07,Toothpaste,28,56
+2025-03-07,Toothbrush,13,41
+2025-03-07,Facewash,25,120
+2025-03-07,Detergent,5,32
+2025-03-07,Phenyl,27,92
+2025-03-07,Room Freshener,28,32
+2025-03-07,Biscuits,9,53
+2025-03-07,Namkeen,25,10
+2025-03-07,Maggie Noodles,14,10
+2025-03-07,Chips Packet,20,14
+2025-03-07,Juice 1L,3,60
+2025-03-07,Cold Drink 1.25L,21,60
+2025-03-07,Peanut Butter 340g,51,110
+2025-03-07,Chocolates Bar,43,31
+2025-03-07,Ice Cream 500ml,31,98
+2025-03-07,Paneer 200g,20,130
+2025-03-07,Mushroom pack,16,60
+2025-03-07,Green Peas 500g,36,40
+2025-03-07,Onion 1kg,47,90
+2025-03-07,Potato 1kg,30,90
+2025-03-07,Tomato 1kg,22,110
+2025-03-07,Cauliflower,17,60
+2025-03-07,Carrot 1kg,9,110
+2025-03-07,Apple 1kg,17,50
+2025-03-07,Banana Dozen,14,50
+2025-03-07,Orange 1kg,34,50
+2025-03-07,Pineapple,26,110
+2025-03-07,Papaya 1kg,24,110
+2025-03-08,Basmati Rice 5kg,30,170
+2025-03-08,Wheat Flour 10kg,31,170
+2025-03-08,Sugar 1kg,34,62
+2025-03-08,Sunflower Oil 1L,39,142
+2025-03-08,Milk 500ml,23,30
+2025-03-08,Butter 200g,32,110
+2025-03-08,Cheese 200g,15,110
+2025-03-08,Curd 500g,36,130
+2025-03-08,Tea 250g,34,142
+2025-03-08,Coffee 200g,34,142
+2025-03-08,Eggs (12),25,94
+2025-03-08,Bread,4,35
+2025-03-08,Bun Pack,39,27
+2025-03-08,Tomato Ketchup,37,22
+2025-03-08,Salt 1kg,18,28
+2025-03-08,Poha 1kg,38,18
+2025-03-08,Cornflakes 500g,34,53
+2025-03-08,Atta 5kg,3,350
+2025-03-08,Dal 1kg,15,31
+2025-03-08,Chana 1kg,30,41
+2025-03-08,Rajma 1kg,32,142
+2025-03-08,Soap,27,72
+2025-03-08,Shampoo,26,56
+2025-03-08,Toothpaste,26,120
+2025-03-08,Toothbrush,23,98
+2025-03-08,Facewash,23,32
+2025-03-08,Detergent,26,92
+2025-03-08,Phenyl,19,92
+2025-03-08,Room Freshener,19,92
+2025-03-08,Biscuits,31,14
+2025-03-08,Namkeen,37,40
+2025-03-08,Maggie Noodles,35,10
+2025-03-08,Chips Packet,21,14
+2025-03-08,Juice 1L,21,48
+2025-03-08,Cold Drink 1.25L,40,60
+2025-03-08,Peanut Butter 340g,33,60
+2025-03-08,Chocolates Bar,51,31
+2025-03-08,Ice Cream 500ml,28,41
+2025-03-08,Paneer 200g,22,130
+2025-03-08,Mushroom pack,3,40
+2025-03-08,Green Peas 500g,42,50
+2025-03-08,Onion 1kg,35,60
+2025-03-08,Potato 1kg,38,50
+2025-03-08,Tomato 1kg,24,110
+2025-03-08,Cauliflower,37,50
+2025-03-08,Carrot 1kg,34,40
+2025-03-08,Apple 1kg,37,50
+2025-03-08,Banana Dozen,20,32
+2025-03-08,Orange 1kg,19,32
+2025-03-08,Pineapple,44,110
+2025-03-08,Papaya 1kg,24,110
+2025-03-09,Basmati Rice 5kg,3,380
+2025-03-09,Wheat Flour 10kg,33,460
+2025-03-09,Sugar 1kg,25,62
+2025-03-09,Sunflower Oil 1L,55,142
+2025-03-09,Milk 500ml,3,27
+2025-03-09,Butter 200g,20,110
+2025-03-09,Cheese 200g,25,180
+2025-03-09,Curd 500g,23,130
+2025-03-09,Tea 250g,33,98
+2025-03-09,Coffee 200g,43,35
+2025-03-09,Eggs (12),23,88
+2025-03-09,Bread,28,38
+2025-03-09,Bun Pack,32,35
+2025-03-09,Tomato Ketchup,24,90
+2025-03-09,Salt 1kg,35,28
+2025-03-09,Poha 1kg,13,25
+2025-03-09,Cornflakes 500g,39,53
+2025-03-09,Atta 5kg,33,350
+2025-03-09,Dal 1kg,17,98
+2025-03-09,Chana 1kg,19,31
+2025-03-09,Rajma 1kg,10,35
+2025-03-09,Soap,11,92
+2025-03-09,Shampoo,41,44
+2025-03-09,Toothpaste,16,72
+2025-03-09,Toothbrush,30,35
+2025-03-09,Facewash,40,72
+2025-03-09,Detergent,34,44
+2025-03-09,Phenyl,25,44
+2025-03-09,Room Freshener,35,56
+2025-03-09,Biscuits,24,18
+2025-03-09,Namkeen,11,10
+2025-03-09,Maggie Noodles,23,53
+2025-03-09,Chips Packet,37,18
+2025-03-09,Juice 1L,16,48
+2025-03-09,Cold Drink 1.25L,16,45
+2025-03-09,Peanut Butter 340g,17,60
+2025-03-09,Chocolates Bar,24,98
+2025-03-09,Ice Cream 500ml,30,98
+2025-03-09,Paneer 200g,8,90
+2025-03-09,Mushroom pack,26,22
+2025-03-09,Green Peas 500g,14,40
+2025-03-09,Onion 1kg,5,40
+2025-03-09,Potato 1kg,18,110
+2025-03-09,Tomato 1kg,38,90
+2025-03-09,Cauliflower,7,40
+2025-03-09,Carrot 1kg,42,32
+2025-03-09,Apple 1kg,37,32
+2025-03-09,Banana Dozen,12,32
+2025-03-09,Orange 1kg,6,110
+2025-03-09,Pineapple,58,110
+2025-03-09,Papaya 1kg,20,90
+2025-03-10,Basmati Rice 5kg,27,170
+2025-03-10,Wheat Flour 10kg,23,350
+2025-03-10,Sugar 1kg,31,28
+2025-03-10,Sunflower Oil 1L,11,98
+2025-03-10,Milk 500ml,46,30
+2025-03-10,Butter 200g,21,60
+2025-03-10,Cheese 200g,37,110
+2025-03-10,Curd 500g,15,90
+2025-03-10,Tea 250g,17,142
+2025-03-10,Coffee 200g,4,142
+2025-03-10,Eggs (12),37,94
+2025-03-10,Bread,26,35
+2025-03-10,Bun Pack,36,38
+2025-03-10,Tomato Ketchup,34,110
+2025-03-10,Salt 1kg,13,28
+2025-03-10,Poha 1kg,21,53
+2025-03-10,Cornflakes 500g,12,14
+2025-03-10,Atta 5kg,28,460
+2025-03-10,Dal 1kg,9,41
+2025-03-10,Chana 1kg,10,41
+2025-03-10,Rajma 1kg,15,35
+2025-03-10,Soap,6,92
+2025-03-10,Shampoo,32,92
+2025-03-10,Toothpaste,39,44
+2025-03-10,Toothbrush,3,142
+2025-03-10,Facewash,27,120
+2025-03-10,Detergent,23,72
+2025-03-10,Phenyl,36,32
+2025-03-10,Room Freshener,24,44
+2025-03-10,Biscuits,50,53
+2025-03-10,Namkeen,33,10
+2025-03-10,Maggie Noodles,27,25
+2025-03-10,Chips Packet,22,14
+2025-03-10,Juice 1L,9,60
+2025-03-10,Cold Drink 1.25L,26,45
+2025-03-10,Peanut Butter 340g,27,110
+2025-03-10,Chocolates Bar,13,41
+2025-03-10,Ice Cream 500ml,49,41
+2025-03-10,Paneer 200g,33,130
+2025-03-10,Mushroom pack,28,60
+2025-03-10,Green Peas 500g,36,90
+2025-03-10,Onion 1kg,12,90
+2025-03-10,Potato 1kg,31,22
+2025-03-10,Tomato 1kg,3,32
+2025-03-10,Cauliflower,9,110
+2025-03-10,Carrot 1kg,20,60
+2025-03-10,Apple 1kg,27,40
+2025-03-10,Banana Dozen,17,40
+2025-03-10,Orange 1kg,8,60
+2025-03-10,Pineapple,13,40
+2025-03-10,Papaya 1kg,37,110
+2025-03-11,Basmati Rice 5kg,49,350
+2025-03-11,Wheat Flour 10kg,21,350
+2025-03-11,Sugar 1kg,14,62
+2025-03-11,Sunflower Oil 1L,33,98
+2025-03-11,Milk 500ml,28,27
+2025-03-11,Butter 200g,21,110
+2025-03-11,Cheese 200g,19,110
+2025-03-11,Curd 500g,52,90
+2025-03-11,Tea 250g,12,142
+2025-03-11,Coffee 200g,3,35
+2025-03-11,Eggs (12),13,94
+2025-03-11,Bread,52,38
+2025-03-11,Bun Pack,21,38
+2025-03-11,Tomato Ketchup,17,40
+2025-03-11,Salt 1kg,27,62
+2025-03-11,Poha 1kg,48,40
+2025-03-11,Cornflakes 500g,40,35
+2025-03-11,Atta 5kg,33,350
+2025-03-11,Dal 1kg,25,41
+2025-03-11,Chana 1kg,25,31
+2025-03-11,Rajma 1kg,41,31
+2025-03-11,Soap,37,92
+2025-03-11,Shampoo,21,32
+2025-03-11,Toothpaste,26,44
+2025-03-11,Toothbrush,34,142
+2025-03-11,Facewash,26,32
+2025-03-11,Detergent,22,56
+2025-03-11,Phenyl,23,92
+2025-03-11,Room Freshener,38,56
+2025-03-11,Biscuits,24,14
+2025-03-11,Namkeen,51,40
+2025-03-11,Maggie Noodles,29,53
+2025-03-11,Chips Packet,35,35
+2025-03-11,Juice 1L,3,48
+2025-03-11,Cold Drink 1.25L,25,48
+2025-03-11,Peanut Butter 340g,37,60
+2025-03-11,Chocolates Bar,42,31
+2025-03-11,Ice Cream 500ml,3,98
+2025-03-11,Paneer 200g,17,130
+2025-03-11,Mushroom pack,37,22
+2025-03-11,Green Peas 500g,28,110
+2025-03-11,Onion 1kg,35,32
+2025-03-11,Potato 1kg,33,40
+2025-03-11,Tomato 1kg,25,40
+2025-03-11,Cauliflower,18,90
+2025-03-11,Carrot 1kg,41,60
+2025-03-11,Apple 1kg,36,50
+2025-03-11,Banana Dozen,28,22
+2025-03-11,Orange 1kg,19,50
+2025-03-11,Pineapple,42,60
+2025-03-11,Papaya 1kg,14,40
+2025-03-12,Basmati Rice 5kg,34,380
+2025-03-12,Wheat Flour 10kg,8,460
+2025-03-12,Sugar 1kg,13,57
+2025-03-12,Sunflower Oil 1L,3,98
+2025-03-12,Milk 500ml,10,34
+2025-03-12,Butter 200g,23,110
+2025-03-12,Cheese 200g,15,110
+2025-03-12,Curd 500g,24,90
+2025-03-12,Tea 250g,33,41
+2025-03-12,Coffee 200g,39,142
+2025-03-12,Eggs (12),44,88
+2025-03-12,Bread,17,35
+2025-03-12,Bun Pack,18,27
+2025-03-12,Tomato Ketchup,31,110
+2025-03-12,Salt 1kg,17,47
+2025-03-12,Poha 1kg,42,40
+2025-03-12,Cornflakes 500g,18,10
+2025-03-12,Atta 5kg,29,350
+2025-03-12,Dal 1kg,20,142
+2025-03-12,Chana 1kg,27,31
+2025-03-12,Rajma 1kg,6,98
+2025-03-12,Soap,14,32
+2025-03-12,Shampoo,26,56
+2025-03-12,Toothpaste,22,56
+2025-03-12,Toothbrush,3,31
+2025-03-12,Facewash,31,56
+2025-03-12,Detergent,22,56
+2025-03-12,Phenyl,13,120
+2025-03-12,Room Freshener,14,56
+2025-03-12,Biscuits,24,40
+2025-03-12,Namkeen,46,35
+2025-03-12,Maggie Noodles,33,35
+2025-03-12,Chips Packet,12,35
+2025-03-12,Juice 1L,24,48
+2025-03-12,Cold Drink 1.25L,39,45
+2025-03-12,Peanut Butter 340g,26,110
+2025-03-12,Chocolates Bar,35,41
+2025-03-12,Ice Cream 500ml,38,31
+2025-03-12,Paneer 200g,26,130
+2025-03-12,Mushroom pack,38,60
+2025-03-12,Green Peas 500g,25,22
+2025-03-12,Onion 1kg,21,90
+2025-03-12,Potato 1kg,21,40
+2025-03-12,Tomato 1kg,28,60
+2025-03-12,Cauliflower,17,50
+2025-03-12,Carrot 1kg,37,32
+2025-03-12,Apple 1kg,23,32
+2025-03-12,Banana Dozen,18,50
+2025-03-12,Orange 1kg,32,50
+2025-03-12,Pineapple,15,32
+2025-03-12,Papaya 1kg,35,90
+2025-03-13,Basmati Rice 5kg,27,380
+2025-03-13,Wheat Flour 10kg,25,460
+2025-03-13,Sugar 1kg,34,62
+2025-03-13,Sunflower Oil 1L,8,142
+2025-03-13,Milk 500ml,21,30
+2025-03-13,Butter 200g,27,60
+2025-03-13,Cheese 200g,31,110
+2025-03-13,Curd 500g,25,130
+2025-03-13,Tea 250g,32,142
+2025-03-13,Coffee 200g,27,98
+2025-03-13,Eggs (12),31,94
+2025-03-13,Bread,17,27
+2025-03-13,Bun Pack,34,35
+2025-03-13,Tomato Ketchup,36,22
+2025-03-13,Salt 1kg,17,28
+2025-03-13,Poha 1kg,47,18
+2025-03-13,Cornflakes 500g,4,35
+2025-03-13,Atta 5kg,41,170
+2025-03-13,Dal 1kg,19,35
+2025-03-13,Chana 1kg,38,35
+2025-03-13,Rajma 1kg,18,41
+2025-03-13,Soap,47,92
+2025-03-13,Shampoo,26,92
+2025-03-13,Toothpaste,38,92
+2025-03-13,Toothbrush,35,98
+2025-03-13,Facewash,19,120
+2025-03-13,Detergent,30,92
+2025-03-13,Phenyl,27,56
+2025-03-13,Room Freshener,3,44
+2025-03-13,Biscuits,18,25
+2025-03-13,Namkeen,36,18
+2025-03-13,Maggie Noodles,35,10
+2025-03-13,Chips Packet,9,53
+2025-03-13,Juice 1L,42,60
+2025-03-13,Cold Drink 1.25L,29,60
+2025-03-13,Peanut Butter 340g,30,60
+2025-03-13,Chocolates Bar,30,35
+2025-03-13,Ice Cream 500ml,32,142
+2025-03-13,Paneer 200g,27,130
+2025-03-13,Mushroom pack,33,50
+2025-03-13,Green Peas 500g,12,22
+2025-03-13,Onion 1kg,24,110
+2025-03-13,Potato 1kg,16,110
+2025-03-13,Tomato 1kg,46,22
+2025-03-13,Cauliflower,30,90
+2025-03-13,Carrot 1kg,13,90
+2025-03-13,Apple 1kg,7,90
+2025-03-13,Banana Dozen,48,22
+2025-03-13,Orange 1kg,19,50
+2025-03-13,Pineapple,3,110
+2025-03-13,Papaya 1kg,37,22
+2025-03-14,Basmati Rice 5kg,11,460
+2025-03-14,Wheat Flour 10kg,13,380
+2025-03-14,Sugar 1kg,24,62
+2025-03-14,Sunflower Oil 1L,53,98
+2025-03-14,Milk 500ml,24,27
+2025-03-14,Butter 200g,22,110
+2025-03-14,Cheese 200g,25,110
+2025-03-14,Curd 500g,14,90
+2025-03-14,Tea 250g,25,31
+2025-03-14,Coffee 200g,19,41
+2025-03-14,Eggs (12),37,88
+2025-03-14,Bread,46,35
+2025-03-14,Bun Pack,32,38
+2025-03-14,Tomato Ketchup,19,22
+2025-03-14,Salt 1kg,19,62
+2025-03-14,Poha 1kg,41,40
+2025-03-14,Cornflakes 500g,36,10
+2025-03-14,Atta 5kg,46,460
+2025-03-14,Dal 1kg,29,41
+2025-03-14,Chana 1kg,40,35
+2025-03-14,Rajma 1kg,31,35
+2025-03-14,Soap,26,44
+2025-03-14,Shampoo,36,120
+2025-03-14,Toothpaste,49,32
+2025-03-14,Toothbrush,16,98
+2025-03-14,Facewash,20,120
+2025-03-14,Detergent,27,72
+2025-03-14,Phenyl,17,92
+2025-03-14,Room Freshener,19,56
+2025-03-14,Biscuits,12,53
+2025-03-14,Namkeen,18,35
+2025-03-14,Maggie Noodles,24,14
+2025-03-14,Chips Packet,50,40
+2025-03-14,Juice 1L,13,45
+2025-03-14,Cold Drink 1.25L,34,60
+2025-03-14,Peanut Butter 340g,11,60
+2025-03-14,Chocolates Bar,31,142
+2025-03-14,Ice Cream 500ml,21,142
+2025-03-14,Paneer 200g,4,90
+2025-03-14,Mushroom pack,38,90
+2025-03-14,Green Peas 500g,21,60
+2025-03-14,Onion 1kg,35,60
+2025-03-14,Potato 1kg,34,32
+2025-03-14,Tomato 1kg,27,60
+2025-03-14,Cauliflower,37,32
+2025-03-14,Carrot 1kg,23,32
+2025-03-14,Apple 1kg,46,50
+2025-03-14,Banana Dozen,22,32
+2025-03-14,Orange 1kg,35,40
+2025-03-14,Pineapple,34,60
+2025-03-14,Papaya 1kg,27,40
+2025-03-15,Basmati Rice 5kg,42,170
+2025-03-15,Wheat Flour 10kg,41,380
+2025-03-15,Sugar 1kg,29,62
+2025-03-15,Sunflower Oil 1L,16,41
+2025-03-15,Milk 500ml,28,27
+2025-03-15,Butter 200g,21,60
+2025-03-15,Cheese 200g,31,110
+2025-03-15,Curd 500g,20,130
+2025-03-15,Tea 250g,3,41
+2025-03-15,Coffee 200g,27,31
+2025-03-15,Eggs (12),29,88
+2025-03-15,Bread,23,38
+2025-03-15,Bun Pack,9,27
+2025-03-15,Tomato Ketchup,38,50
+2025-03-15,Salt 1kg,6,28
+2025-03-15,Poha 1kg,21,40
+2025-03-15,Cornflakes 500g,25,14
+2025-03-15,Atta 5kg,9,460
+2025-03-15,Dal 1kg,21,98
+2025-03-15,Chana 1kg,39,35
+2025-03-15,Rajma 1kg,9,35
+2025-03-15,Soap,6,92
+2025-03-15,Shampoo,31,32
+2025-03-15,Toothpaste,3,32
+2025-03-15,Toothbrush,19,98
+2025-03-15,Facewash,46,56
+2025-03-15,Detergent,21,44
+2025-03-15,Phenyl,18,32
+2025-03-15,Room Freshener,33,92
+2025-03-15,Biscuits,25,10
+2025-03-15,Namkeen,23,35
+2025-03-15,Maggie Noodles,12,18
+2025-03-15,Chips Packet,25,40
+2025-03-15,Juice 1L,3,48
+2025-03-15,Cold Drink 1.25L,19,60
+2025-03-15,Peanut Butter 340g,3,60
+2025-03-15,Chocolates Bar,25,35
+2025-03-15,Ice Cream 500ml,29,41
+2025-03-15,Paneer 200g,30,90
+2025-03-15,Mushroom pack,3,110
+2025-03-15,Green Peas 500g,38,32
+2025-03-15,Onion 1kg,12,60
+2025-03-15,Potato 1kg,28,110
+2025-03-15,Tomato 1kg,17,90
+2025-03-15,Cauliflower,23,32
+2025-03-15,Carrot 1kg,24,22
+2025-03-15,Apple 1kg,27,22
+2025-03-15,Banana Dozen,27,60
+2025-03-15,Orange 1kg,27,60
+2025-03-15,Pineapple,21,22
+2025-03-15,Papaya 1kg,32,110
+2025-03-16,Basmati Rice 5kg,26,380
+2025-03-16,Wheat Flour 10kg,35,350
+2025-03-16,Sugar 1kg,46,62
+2025-03-16,Sunflower Oil 1L,29,31
+2025-03-16,Milk 500ml,11,27
+2025-03-16,Butter 200g,37,60
+2025-03-16,Cheese 200g,21,110
+2025-03-16,Curd 500g,44,130
+2025-03-16,Tea 250g,30,41
+2025-03-16,Coffee 200g,4,35
+2025-03-16,Eggs (12),13,88
+2025-03-16,Bread,34,27
+2025-03-16,Bun Pack,20,35
+2025-03-16,Tomato Ketchup,22,50
+2025-03-16,Salt 1kg,25,47
+2025-03-16,Poha 1kg,9,35
+2025-03-16,Cornflakes 500g,5,18
+2025-03-16,Atta 5kg,13,380
+2025-03-16,Dal 1kg,3,31
+2025-03-16,Chana 1kg,21,35
+2025-03-16,Rajma 1kg,24,35
+2025-03-16,Soap,30,44
+2025-03-16,Shampoo,12,120
+2025-03-16,Toothpaste,62,44
+2025-03-16,Toothbrush,25,98
+2025-03-16,Facewash,8,92
+2025-03-16,Detergent,5,72
+2025-03-16,Phenyl,3,120
+2025-03-16,Room Freshener,18,120
+2025-03-16,Biscuits,21,18
+2025-03-16,Namkeen,29,18
+2025-03-16,Maggie Noodles,15,35
+2025-03-16,Chips Packet,21,25
+2025-03-16,Juice 1L,14,60
+2025-03-16,Cold Drink 1.25L,13,45
+2025-03-16,Peanut Butter 340g,27,110
+2025-03-16,Chocolates Bar,41,41
+2025-03-16,Ice Cream 500ml,43,31
+2025-03-16,Paneer 200g,34,90
+2025-03-16,Mushroom pack,13,40
+2025-03-16,Green Peas 500g,22,50
+2025-03-16,Onion 1kg,13,90
+2025-03-16,Potato 1kg,31,50
+2025-03-16,Tomato 1kg,17,32
+2025-03-16,Cauliflower,28,90
+2025-03-16,Carrot 1kg,41,22
+2025-03-16,Apple 1kg,24,60
+2025-03-16,Banana Dozen,26,40
+2025-03-16,Orange 1kg,19,90
+2025-03-16,Pineapple,39,110
+2025-03-16,Papaya 1kg,29,60
+2025-03-17,Basmati Rice 5kg,16,350
+2025-03-17,Wheat Flour 10kg,17,460
+2025-03-17,Sugar 1kg,38,62
+2025-03-17,Sunflower Oil 1L,21,31
+2025-03-17,Milk 500ml,33,30
+2025-03-17,Butter 200g,16,110
+2025-03-17,Cheese 200g,21,180
+2025-03-17,Curd 500g,39,90
+2025-03-17,Tea 250g,27,31
+2025-03-17,Coffee 200g,15,41
+2025-03-17,Eggs (12),19,88
+2025-03-17,Bread,17,27
+2025-03-17,Bun Pack,22,27
+2025-03-17,Tomato Ketchup,23,50
+2025-03-17,Salt 1kg,16,28
+2025-03-17,Poha 1kg,17,14
+2025-03-17,Cornflakes 500g,33,10
+2025-03-17,Atta 5kg,8,350
+2025-03-17,Dal 1kg,19,142
+2025-03-17,Chana 1kg,16,41
+2025-03-17,Rajma 1kg,7,31
+2025-03-17,Soap,3,32
+2025-03-17,Shampoo,29,120
+2025-03-17,Toothpaste,39,44
+2025-03-17,Toothbrush,27,98
+2025-03-17,Facewash,28,92
+2025-03-17,Detergent,11,32
+2025-03-17,Phenyl,16,72
+2025-03-17,Room Freshener,39,72
+2025-03-17,Biscuits,22,35
+2025-03-17,Namkeen,27,40
+2025-03-17,Maggie Noodles,17,14
+2025-03-17,Chips Packet,11,14
+2025-03-17,Juice 1L,33,60
+2025-03-17,Cold Drink 1.25L,7,60
+2025-03-17,Peanut Butter 340g,9,110
+2025-03-17,Chocolates Bar,3,98
+2025-03-17,Ice Cream 500ml,17,41
+2025-03-17,Paneer 200g,13,130
+2025-03-17,Mushroom pack,32,32
+2025-03-17,Green Peas 500g,23,60
+2025-03-17,Onion 1kg,14,22
+2025-03-17,Potato 1kg,3,50
+2025-03-17,Tomato 1kg,19,60
+2025-03-17,Cauliflower,35,22
+2025-03-17,Carrot 1kg,34,22
+2025-03-17,Apple 1kg,17,110
+2025-03-17,Banana Dozen,28,32
+2025-03-17,Orange 1kg,30,90
+2025-03-17,Pineapple,29,60
+2025-03-17,Papaya 1kg,33,110
+2025-03-18,Basmati Rice 5kg,36,460
+2025-03-18,Wheat Flour 10kg,12,350
+2025-03-18,Sugar 1kg,14,47
+2025-03-18,Sunflower Oil 1L,3,98
+2025-03-18,Milk 500ml,31,30
+2025-03-18,Butter 200g,50,60
+2025-03-18,Cheese 200g,11,180
+2025-03-18,Curd 500g,24,130
+2025-03-18,Tea 250g,35,98
+2025-03-18,Coffee 200g,20,31
+2025-03-18,Eggs (12),30,88
+2025-03-18,Bread,51,35
+2025-03-18,Bun Pack,33,35
+2025-03-18,Tomato Ketchup,28,50
+2025-03-18,Salt 1kg,28,62
+2025-03-18,Poha 1kg,18,18
+2025-03-18,Cornflakes 500g,36,14
+2025-03-18,Atta 5kg,19,350
+2025-03-18,Dal 1kg,18,98
+2025-03-18,Chana 1kg,33,41
+2025-03-18,Rajma 1kg,26,31
+2025-03-18,Soap,3,120
+2025-03-18,Shampoo,22,32
+2025-03-18,Toothpaste,41,92
+2025-03-18,Toothbrush,31,98
+2025-03-18,Facewash,3,32
+2025-03-18,Detergent,25,92
+2025-03-18,Phenyl,17,44
+2025-03-18,Room Freshener,22,72
+2025-03-18,Biscuits,31,25
+2025-03-18,Namkeen,25,35
+2025-03-18,Maggie Noodles,33,35
+2025-03-18,Chips Packet,19,18
+2025-03-18,Juice 1L,43,60
+2025-03-18,Cold Drink 1.25L,39,60
+2025-03-18,Peanut Butter 340g,16,60
+2025-03-18,Chocolates Bar,24,41
+2025-03-18,Ice Cream 500ml,26,31
+2025-03-18,Paneer 200g,20,90
+2025-03-18,Mushroom pack,18,22
+2025-03-18,Green Peas 500g,20,60
+2025-03-18,Onion 1kg,17,60
+2025-03-18,Potato 1kg,21,22
+2025-03-18,Tomato 1kg,26,22
+2025-03-18,Cauliflower,25,90
+2025-03-18,Carrot 1kg,6,60
+2025-03-18,Apple 1kg,35,60
+2025-03-18,Banana Dozen,3,50
+2025-03-18,Orange 1kg,36,90
+2025-03-18,Pineapple,23,90
+2025-03-18,Papaya 1kg,36,40
+2025-03-19,Basmati Rice 5kg,10,350
+2025-03-19,Wheat Flour 10kg,3,170
+2025-03-19,Sugar 1kg,35,57
+2025-03-19,Sunflower Oil 1L,34,41
+2025-03-19,Milk 500ml,22,30
+2025-03-19,Butter 200g,12,60
+2025-03-19,Cheese 200g,45,180
+2025-03-19,Curd 500g,34,90
+2025-03-19,Tea 250g,6,41
+2025-03-19,Coffee 200g,37,41
+2025-03-19,Eggs (12),10,79
+2025-03-19,Bread,31,27
+2025-03-19,Bun Pack,23,27
+2025-03-19,Tomato Ketchup,19,60
+2025-03-19,Salt 1kg,24,62
+2025-03-19,Poha 1kg,51,53
+2025-03-19,Cornflakes 500g,20,14
+2025-03-19,Atta 5kg,31,460
+2025-03-19,Dal 1kg,30,142
+2025-03-19,Chana 1kg,39,41
+2025-03-19,Rajma 1kg,28,31
+2025-03-19,Soap,27,32
+2025-03-19,Shampoo,30,44
+2025-03-19,Toothpaste,26,72
+2025-03-19,Toothbrush,22,41
+2025-03-19,Facewash,20,44
+2025-03-19,Detergent,34,72
+2025-03-19,Phenyl,16,56
+2025-03-19,Room Freshener,3,120
+2025-03-19,Biscuits,23,10
+2025-03-19,Namkeen,17,35
+2025-03-19,Maggie Noodles,27,18
+2025-03-19,Chips Packet,17,10
+2025-03-19,Juice 1L,24,60
+2025-03-19,Cold Drink 1.25L,20,60
+2025-03-19,Peanut Butter 340g,27,110
+2025-03-19,Chocolates Bar,25,41
+2025-03-19,Ice Cream 500ml,18,98
+2025-03-19,Paneer 200g,39,90
+2025-03-19,Mushroom pack,17,40
+2025-03-19,Green Peas 500g,19,90
+2025-03-19,Onion 1kg,19,90
+2025-03-19,Potato 1kg,39,32
+2025-03-19,Tomato 1kg,33,110
+2025-03-19,Cauliflower,25,22
+2025-03-19,Carrot 1kg,14,50
+2025-03-19,Apple 1kg,16,22
+2025-03-19,Banana Dozen,33,32
+2025-03-19,Orange 1kg,14,22
+2025-03-19,Pineapple,14,22
+2025-03-19,Papaya 1kg,24,50
+2025-03-20,Basmati Rice 5kg,31,350
+2025-03-20,Wheat Flour 10kg,15,170
+2025-03-20,Sugar 1kg,20,62
+2025-03-20,Sunflower Oil 1L,24,98
+2025-03-20,Milk 500ml,12,30
+2025-03-20,Butter 200g,20,110
+2025-03-20,Cheese 200g,14,180
+2025-03-20,Curd 500g,17,90
+2025-03-20,Tea 250g,9,98
+2025-03-20,Coffee 200g,11,98
+2025-03-20,Eggs (12),20,88
+2025-03-20,Bread,27,38
+2025-03-20,Bun Pack,31,35
+2025-03-20,Tomato Ketchup,10,50
+2025-03-20,Salt 1kg,38,47
+2025-03-20,Poha 1kg,28,35
+2025-03-20,Cornflakes 500g,5,35
+2025-03-20,Atta 5kg,29,170
+2025-03-20,Dal 1kg,44,98
+2025-03-20,Chana 1kg,23,35
+2025-03-20,Rajma 1kg,20,31
+2025-03-20,Soap,23,72
+2025-03-20,Shampoo,23,56
+2025-03-20,Toothpaste,24,72
+2025-03-20,Toothbrush,31,142
+2025-03-20,Facewash,42,32
+2025-03-20,Detergent,19,56
+2025-03-20,Phenyl,31,92
+2025-03-20,Room Freshener,3,120
+2025-03-20,Biscuits,28,35
+2025-03-20,Namkeen,35,53
+2025-03-20,Maggie Noodles,27,10
+2025-03-20,Chips Packet,10,25
+2025-03-20,Juice 1L,22,48
+2025-03-20,Cold Drink 1.25L,14,48
+2025-03-20,Peanut Butter 340g,28,110
+2025-03-20,Chocolates Bar,8,35
+2025-03-20,Ice Cream 500ml,18,142
+2025-03-20,Paneer 200g,11,90
+2025-03-20,Mushroom pack,23,32
+2025-03-20,Green Peas 500g,25,32
+2025-03-20,Onion 1kg,7,40
+2025-03-20,Potato 1kg,11,50
+2025-03-20,Tomato 1kg,33,90
+2025-03-20,Cauliflower,20,32
+2025-03-20,Carrot 1kg,15,60
+2025-03-20,Apple 1kg,3,32
+2025-03-20,Banana Dozen,27,90
+2025-03-20,Orange 1kg,36,110
+2025-03-20,Pineapple,45,90
+2025-03-20,Papaya 1kg,15,32
+2025-03-21,Basmati Rice 5kg,6,380
+2025-03-21,Wheat Flour 10kg,40,380
+2025-03-21,Sugar 1kg,27,62
+2025-03-21,Sunflower Oil 1L,14,142
+2025-03-21,Milk 500ml,18,30
+2025-03-21,Butter 200g,27,60
+2025-03-21,Cheese 200g,22,180
+2025-03-21,Curd 500g,26,130
+2025-03-21,Tea 250g,44,98
+2025-03-21,Coffee 200g,43,98
+2025-03-21,Eggs (12),38,94
+2025-03-21,Bread,7,35
+2025-03-21,Bun Pack,37,35
+2025-03-21,Tomato Ketchup,35,110
+2025-03-21,Salt 1kg,31,28
+2025-03-21,Poha 1kg,19,35
+2025-03-21,Cornflakes 500g,19,53
+2025-03-21,Atta 5kg,14,380
+2025-03-21,Dal 1kg,24,35
+2025-03-21,Chana 1kg,23,98
+2025-03-21,Rajma 1kg,27,31
+2025-03-21,Soap,31,120
+2025-03-21,Shampoo,39,56
+2025-03-21,Toothpaste,31,120
+2025-03-21,Toothbrush,28,41
+2025-03-21,Facewash,8,44
+2025-03-21,Detergent,31,120
+2025-03-21,Phenyl,14,120
+2025-03-21,Room Freshener,45,56
+2025-03-21,Biscuits,33,35
+2025-03-21,Namkeen,20,35
+2025-03-21,Maggie Noodles,31,35
+2025-03-21,Chips Packet,8,35
+2025-03-21,Juice 1L,3,48
+2025-03-21,Cold Drink 1.25L,26,48
+2025-03-21,Peanut Butter 340g,28,110
+2025-03-21,Chocolates Bar,26,98
+2025-03-21,Ice Cream 500ml,26,31
+2025-03-21,Paneer 200g,29,130
+2025-03-21,Mushroom pack,11,22
+2025-03-21,Green Peas 500g,34,60
+2025-03-21,Onion 1kg,39,90
+2025-03-21,Potato 1kg,13,40
+2025-03-21,Tomato 1kg,14,50
+2025-03-21,Cauliflower,22,110
+2025-03-21,Carrot 1kg,29,50
+2025-03-21,Apple 1kg,42,60
+2025-03-21,Banana Dozen,21,22
+2025-03-21,Orange 1kg,18,60
+2025-03-21,Pineapple,24,32
+2025-03-21,Papaya 1kg,3,50
+2025-03-22,Basmati Rice 5kg,35,350
+2025-03-22,Wheat Flour 10kg,27,170
+2025-03-22,Sugar 1kg,26,62
+2025-03-22,Sunflower Oil 1L,6,31
+2025-03-22,Milk 500ml,18,27
+2025-03-22,Butter 200g,11,110
+2025-03-22,Cheese 200g,31,110
+2025-03-22,Curd 500g,30,130
+2025-03-22,Tea 250g,24,98
+2025-03-22,Coffee 200g,15,41
+2025-03-22,Eggs (12),21,79
+2025-03-22,Bread,16,38
+2025-03-22,Bun Pack,15,35
+2025-03-22,Tomato Ketchup,37,90
+2025-03-22,Salt 1kg,56,47
+2025-03-22,Poha 1kg,30,10
+2025-03-22,Cornflakes 500g,33,53
+2025-03-22,Atta 5kg,29,350
+2025-03-22,Dal 1kg,46,41
+2025-03-22,Chana 1kg,9,41
+2025-03-22,Rajma 1kg,24,31
+2025-03-22,Soap,19,56
+2025-03-22,Shampoo,49,92
+2025-03-22,Toothpaste,14,120
+2025-03-22,Toothbrush,37,98
+2025-03-22,Facewash,25,56
+2025-03-22,Detergent,24,32
+2025-03-22,Phenyl,17,72
+2025-03-22,Room Freshener,15,44
+2025-03-22,Biscuits,38,40
+2025-03-22,Namkeen,15,53
+2025-03-22,Maggie Noodles,28,40
+2025-03-22,Chips Packet,21,25
+2025-03-22,Juice 1L,20,45
+2025-03-22,Cold Drink 1.25L,31,48
+2025-03-22,Peanut Butter 340g,29,110
+2025-03-22,Chocolates Bar,44,31
+2025-03-22,Ice Cream 500ml,21,98
+2025-03-22,Paneer 200g,16,90
+2025-03-22,Mushroom pack,40,50
+2025-03-22,Green Peas 500g,19,60
+2025-03-22,Onion 1kg,3,40
+2025-03-22,Potato 1kg,12,40
+2025-03-22,Tomato 1kg,8,60
+2025-03-22,Cauliflower,21,32
+2025-03-22,Carrot 1kg,21,22
+2025-03-22,Apple 1kg,16,60
+2025-03-22,Banana Dozen,13,22
+2025-03-22,Orange 1kg,11,50
+2025-03-22,Pineapple,3,110
+2025-03-22,Papaya 1kg,37,60
+2025-03-23,Basmati Rice 5kg,29,380
+2025-03-23,Wheat Flour 10kg,11,170
+2025-03-23,Sugar 1kg,55,28
+2025-03-23,Sunflower Oil 1L,27,142
+2025-03-23,Milk 500ml,34,27
+2025-03-23,Butter 200g,31,110
+2025-03-23,Cheese 200g,14,110
+2025-03-23,Curd 500g,38,90
+2025-03-23,Tea 250g,12,142
+2025-03-23,Coffee 200g,24,41
+2025-03-23,Eggs (12),10,94
+2025-03-23,Bread,21,27
+2025-03-23,Bun Pack,39,27
+2025-03-23,Tomato Ketchup,56,60
+2025-03-23,Salt 1kg,15,47
+2025-03-23,Poha 1kg,32,10
+2025-03-23,Cornflakes 500g,27,18
+2025-03-23,Atta 5kg,40,460
+2025-03-23,Dal 1kg,21,98
+2025-03-23,Chana 1kg,3,98
+2025-03-23,Rajma 1kg,11,35
+2025-03-23,Soap,14,72
+2025-03-23,Shampoo,13,92
+2025-03-23,Toothpaste,18,72
+2025-03-23,Toothbrush,18,31
+2025-03-23,Facewash,20,56
+2025-03-23,Detergent,44,32
+2025-03-23,Phenyl,21,120
+2025-03-23,Room Freshener,34,120
+2025-03-23,Biscuits,32,53
+2025-03-23,Namkeen,19,18
+2025-03-23,Maggie Noodles,28,25
+2025-03-23,Chips Packet,13,25
+2025-03-23,Juice 1L,31,45
+2025-03-23,Cold Drink 1.25L,18,60
+2025-03-23,Peanut Butter 340g,34,60
+2025-03-23,Chocolates Bar,26,142
+2025-03-23,Ice Cream 500ml,48,35
+2025-03-23,Paneer 200g,18,130
+2025-03-23,Mushroom pack,42,110
+2025-03-23,Green Peas 500g,22,22
+2025-03-23,Onion 1kg,28,40
+2025-03-23,Potato 1kg,35,40
+2025-03-23,Tomato 1kg,29,50
+2025-03-23,Cauliflower,20,110
+2025-03-23,Carrot 1kg,11,110
+2025-03-23,Apple 1kg,18,110
+2025-03-23,Banana Dozen,9,40
+2025-03-23,Orange 1kg,40,40
+2025-03-23,Pineapple,20,60
+2025-03-23,Papaya 1kg,24,110
+2025-03-24,Basmati Rice 5kg,21,350
+2025-03-24,Wheat Flour 10kg,31,460
+2025-03-24,Sugar 1kg,35,62
+2025-03-24,Sunflower Oil 1L,25,31
+2025-03-24,Milk 500ml,26,34
+2025-03-24,Butter 200g,31,60
+2025-03-24,Cheese 200g,51,110
+2025-03-24,Curd 500g,7,90
+2025-03-24,Tea 250g,21,142
+2025-03-24,Coffee 200g,23,31
+2025-03-24,Eggs (12),22,79
+2025-03-24,Bread,3,38
+2025-03-24,Bun Pack,21,27
+2025-03-24,Tomato Ketchup,12,110
+2025-03-24,Salt 1kg,12,47
+2025-03-24,Poha 1kg,30,40
+2025-03-24,Cornflakes 500g,35,40
+2025-03-24,Atta 5kg,23,380
+2025-03-24,Dal 1kg,22,98
+2025-03-24,Chana 1kg,25,142
+2025-03-24,Rajma 1kg,38,98
+2025-03-24,Soap,24,92
+2025-03-24,Shampoo,6,92
+2025-03-24,Toothpaste,18,56
+2025-03-24,Toothbrush,25,31
+2025-03-24,Facewash,11,56
+2025-03-24,Detergent,23,44
+2025-03-24,Phenyl,20,92
+2025-03-24,Room Freshener,20,56
+2025-03-24,Biscuits,42,18
+2025-03-24,Namkeen,21,25
+2025-03-24,Maggie Noodles,15,25
+2025-03-24,Chips Packet,29,40
+2025-03-24,Juice 1L,14,60
+2025-03-24,Cold Drink 1.25L,13,60
+2025-03-24,Peanut Butter 340g,35,110
+2025-03-24,Chocolates Bar,22,31
+2025-03-24,Ice Cream 500ml,26,35
+2025-03-24,Paneer 200g,19,130
+2025-03-24,Mushroom pack,22,22
+2025-03-24,Green Peas 500g,5,90
+2025-03-24,Onion 1kg,52,110
+2025-03-24,Potato 1kg,18,40
+2025-03-24,Tomato 1kg,9,22
+2025-03-24,Cauliflower,3,90
+2025-03-24,Carrot 1kg,38,22
+2025-03-24,Apple 1kg,26,110
+2025-03-24,Banana Dozen,28,22
+2025-03-24,Orange 1kg,28,32
+2025-03-24,Pineapple,3,110
+2025-03-24,Papaya 1kg,7,32
+2025-03-25,Basmati Rice 5kg,29,380
+2025-03-25,Wheat Flour 10kg,22,460
+2025-03-25,Sugar 1kg,27,62
+2025-03-25,Sunflower Oil 1L,15,142
+2025-03-25,Milk 500ml,26,27
+2025-03-25,Butter 200g,3,60
+2025-03-25,Cheese 200g,47,110
+2025-03-25,Curd 500g,24,90
+2025-03-25,Tea 250g,20,31
+2025-03-25,Coffee 200g,17,98
+2025-03-25,Eggs (12),31,79
+2025-03-25,Bread,29,27
+2025-03-25,Bun Pack,35,27
+2025-03-25,Tomato Ketchup,11,90
+2025-03-25,Salt 1kg,33,57
+2025-03-25,Poha 1kg,30,53
+2025-03-25,Cornflakes 500g,34,10
+2025-03-25,Atta 5kg,31,170
+2025-03-25,Dal 1kg,20,98
+2025-03-25,Chana 1kg,31,31
+2025-03-25,Rajma 1kg,3,35
+2025-03-25,Soap,16,72
+2025-03-25,Shampoo,36,72
+2025-03-25,Toothpaste,26,44
+2025-03-25,Toothbrush,38,41
+2025-03-25,Facewash,15,92
+2025-03-25,Detergent,11,56
+2025-03-25,Phenyl,41,92
+2025-03-25,Room Freshener,27,72
+2025-03-25,Biscuits,34,18
+2025-03-25,Namkeen,17,14
+2025-03-25,Maggie Noodles,29,35
+2025-03-25,Chips Packet,25,14
+2025-03-25,Juice 1L,16,45
+2025-03-25,Cold Drink 1.25L,28,60
+2025-03-25,Peanut Butter 340g,47,60
+2025-03-25,Chocolates Bar,22,142
+2025-03-25,Ice Cream 500ml,15,142
+2025-03-25,Paneer 200g,18,90
+2025-03-25,Mushroom pack,32,50
+2025-03-25,Green Peas 500g,37,60
+2025-03-25,Onion 1kg,20,40
+2025-03-25,Potato 1kg,25,110
+2025-03-25,Tomato 1kg,15,32
+2025-03-25,Cauliflower,8,40
+2025-03-25,Carrot 1kg,30,40
+2025-03-25,Apple 1kg,3,32
+2025-03-25,Banana Dozen,16,40
+2025-03-25,Orange 1kg,44,22
+2025-03-25,Pineapple,34,50
+2025-03-25,Papaya 1kg,9,50
+2025-03-26,Basmati Rice 5kg,25,460
+2025-03-26,Wheat Flour 10kg,23,350
+2025-03-26,Sugar 1kg,30,62
+2025-03-26,Sunflower Oil 1L,40,35
+2025-03-26,Milk 500ml,19,27
+2025-03-26,Butter 200g,39,110
+2025-03-26,Cheese 200g,26,180
+2025-03-26,Curd 500g,13,90
+2025-03-26,Tea 250g,26,142
+2025-03-26,Coffee 200g,25,142
+2025-03-26,Eggs (12),30,88
+2025-03-26,Bread,11,35
+2025-03-26,Bun Pack,20,35
+2025-03-26,Tomato Ketchup,21,110
+2025-03-26,Salt 1kg,44,57
+2025-03-26,Poha 1kg,23,53
+2025-03-26,Cornflakes 500g,27,40
+2025-03-26,Atta 5kg,39,380
+2025-03-26,Dal 1kg,29,142
+2025-03-26,Chana 1kg,6,98
+2025-03-26,Rajma 1kg,7,142
+2025-03-26,Soap,27,44
+2025-03-26,Shampoo,10,92
+2025-03-26,Toothpaste,32,56
+2025-03-26,Toothbrush,31,35
+2025-03-26,Facewash,12,56
+2025-03-26,Detergent,14,44
+2025-03-26,Phenyl,22,72
+2025-03-26,Room Freshener,19,92
+2025-03-26,Biscuits,25,18
+2025-03-26,Namkeen,30,10
+2025-03-26,Maggie Noodles,12,18
+2025-03-26,Chips Packet,27,35
+2025-03-26,Juice 1L,22,60
+2025-03-26,Cold Drink 1.25L,53,45
+2025-03-26,Peanut Butter 340g,38,110
+2025-03-26,Chocolates Bar,48,35
+2025-03-26,Ice Cream 500ml,19,98
+2025-03-26,Paneer 200g,9,90
+2025-03-26,Mushroom pack,56,40
+2025-03-26,Green Peas 500g,6,50
+2025-03-26,Onion 1kg,28,60
+2025-03-26,Potato 1kg,46,110
+2025-03-26,Tomato 1kg,28,60
+2025-03-26,Cauliflower,20,90
+2025-03-26,Carrot 1kg,17,110
+2025-03-26,Apple 1kg,35,32
+2025-03-26,Banana Dozen,29,60
+2025-03-26,Orange 1kg,24,60
+2025-03-26,Pineapple,28,32
+2025-03-26,Papaya 1kg,37,60
+2025-03-27,Basmati Rice 5kg,14,460
+2025-03-27,Wheat Flour 10kg,17,170
+2025-03-27,Sugar 1kg,27,47
+2025-03-27,Sunflower Oil 1L,3,35
+2025-03-27,Milk 500ml,37,30
+2025-03-27,Butter 200g,27,60
+2025-03-27,Cheese 200g,39,110
+2025-03-27,Curd 500g,20,90
+2025-03-27,Tea 250g,31,31
+2025-03-27,Coffee 200g,26,98
+2025-03-27,Eggs (12),12,94
+2025-03-27,Bread,15,35
+2025-03-27,Bun Pack,35,35
+2025-03-27,Tomato Ketchup,34,90
+2025-03-27,Salt 1kg,51,47
+2025-03-27,Poha 1kg,30,25
+2025-03-27,Cornflakes 500g,17,40
+2025-03-27,Atta 5kg,35,380
+2025-03-27,Dal 1kg,23,142
+2025-03-27,Chana 1kg,20,31
+2025-03-27,Rajma 1kg,27,35
+2025-03-27,Soap,26,44
+2025-03-27,Shampoo,22,44
+2025-03-27,Toothpaste,14,120
+2025-03-27,Toothbrush,36,35
+2025-03-27,Facewash,11,56
+2025-03-27,Detergent,50,92
+2025-03-27,Phenyl,34,92
+2025-03-27,Room Freshener,16,44
+2025-03-27,Biscuits,29,14
+2025-03-27,Namkeen,23,14
+2025-03-27,Maggie Noodles,5,14
+2025-03-27,Chips Packet,36,53
+2025-03-27,Juice 1L,39,48
+2025-03-27,Cold Drink 1.25L,35,48
+2025-03-27,Peanut Butter 340g,17,110
+2025-03-27,Chocolates Bar,34,142
+2025-03-27,Ice Cream 500ml,22,142
+2025-03-27,Paneer 200g,27,130
+2025-03-27,Mushroom pack,39,90
+2025-03-27,Green Peas 500g,42,50
+2025-03-27,Onion 1kg,19,22
+2025-03-27,Potato 1kg,33,32
+2025-03-27,Tomato 1kg,29,32
+2025-03-27,Cauliflower,27,60
+2025-03-27,Carrot 1kg,40,32
+2025-03-27,Apple 1kg,34,60
+2025-03-27,Banana Dozen,13,90
+2025-03-27,Orange 1kg,27,50
+2025-03-27,Pineapple,41,60
+2025-03-27,Papaya 1kg,29,32
+2025-03-28,Basmati Rice 5kg,18,460
+2025-03-28,Wheat Flour 10kg,3,350
+2025-03-28,Sugar 1kg,24,62
+2025-03-28,Sunflower Oil 1L,18,98
+2025-03-28,Milk 500ml,26,27
+2025-03-28,Butter 200g,17,110
+2025-03-28,Cheese 200g,25,180
+2025-03-28,Curd 500g,21,130
+2025-03-28,Tea 250g,26,31
+2025-03-28,Coffee 200g,30,142
+2025-03-28,Eggs (12),22,94
+2025-03-28,Bread,22,27
+2025-03-28,Bun Pack,26,38
+2025-03-28,Tomato Ketchup,27,32
+2025-03-28,Salt 1kg,37,28
+2025-03-28,Poha 1kg,23,40
+2025-03-28,Cornflakes 500g,32,25
+2025-03-28,Atta 5kg,16,170
+2025-03-28,Dal 1kg,29,41
+2025-03-28,Chana 1kg,33,31
+2025-03-28,Rajma 1kg,26,41
+2025-03-28,Soap,20,56
+2025-03-28,Shampoo,17,92
+2025-03-28,Toothpaste,18,56
+2025-03-28,Toothbrush,15,31
+2025-03-28,Facewash,29,32
+2025-03-28,Detergent,26,92
+2025-03-28,Phenyl,51,92
+2025-03-28,Room Freshener,20,44
+2025-03-28,Biscuits,24,53
+2025-03-28,Namkeen,13,25
+2025-03-28,Maggie Noodles,24,14
+2025-03-28,Chips Packet,38,40
+2025-03-28,Juice 1L,21,45
+2025-03-28,Cold Drink 1.25L,28,45
+2025-03-28,Peanut Butter 340g,44,60
+2025-03-28,Chocolates Bar,17,31
+2025-03-28,Ice Cream 500ml,29,31
+2025-03-28,Paneer 200g,32,130
+2025-03-28,Mushroom pack,36,32
+2025-03-28,Green Peas 500g,44,22
+2025-03-28,Onion 1kg,29,32
+2025-03-28,Potato 1kg,14,40
+2025-03-28,Tomato 1kg,37,90
+2025-03-28,Cauliflower,8,60
+2025-03-28,Carrot 1kg,14,60
+2025-03-28,Apple 1kg,32,90
+2025-03-28,Banana Dozen,14,22
+2025-03-28,Orange 1kg,8,22
+2025-03-28,Pineapple,25,60
+2025-03-28,Papaya 1kg,12,50
+2025-03-29,Basmati Rice 5kg,6,350
+2025-03-29,Wheat Flour 10kg,11,380
+2025-03-29,Sugar 1kg,22,47
+2025-03-29,Sunflower Oil 1L,13,35
+2025-03-29,Milk 500ml,34,30
+2025-03-29,Butter 200g,3,110
+2025-03-29,Cheese 200g,24,180
+2025-03-29,Curd 500g,21,130
+2025-03-29,Tea 250g,49,98
+2025-03-29,Coffee 200g,27,98
+2025-03-29,Eggs (12),14,88
+2025-03-29,Bread,16,38
+2025-03-29,Bun Pack,15,38
+2025-03-29,Tomato Ketchup,26,110
+2025-03-29,Salt 1kg,11,28
+2025-03-29,Poha 1kg,19,35
+2025-03-29,Cornflakes 500g,39,53
+2025-03-29,Atta 5kg,15,460
+2025-03-29,Dal 1kg,36,35
+2025-03-29,Chana 1kg,48,142
+2025-03-29,Rajma 1kg,26,35
+2025-03-29,Soap,25,32
+2025-03-29,Shampoo,40,32
+2025-03-29,Toothpaste,27,92
+2025-03-29,Toothbrush,5,35
+2025-03-29,Facewash,15,92
+2025-03-29,Detergent,16,72
+2025-03-29,Phenyl,15,92
+2025-03-29,Room Freshener,22,44
+2025-03-29,Biscuits,44,25
+2025-03-29,Namkeen,31,25
+2025-03-29,Maggie Noodles,25,40
+2025-03-29,Chips Packet,9,25
+2025-03-29,Juice 1L,17,60
+2025-03-29,Cold Drink 1.25L,29,48
+2025-03-29,Peanut Butter 340g,13,60
+2025-03-29,Chocolates Bar,11,142
+2025-03-29,Ice Cream 500ml,27,98
+2025-03-29,Paneer 200g,43,90
+2025-03-29,Mushroom pack,12,22
+2025-03-29,Green Peas 500g,32,110
+2025-03-29,Onion 1kg,22,60
+2025-03-29,Potato 1kg,16,110
+2025-03-29,Tomato 1kg,25,32
+2025-03-29,Cauliflower,30,60
+2025-03-29,Carrot 1kg,27,60
+2025-03-29,Apple 1kg,4,32
+2025-03-29,Banana Dozen,16,50
+2025-03-29,Orange 1kg,30,110
+2025-03-29,Pineapple,23,90
+2025-03-29,Papaya 1kg,32,110
+2025-03-30,Basmati Rice 5kg,27,350
+2025-03-30,Wheat Flour 10kg,9,170
+2025-03-30,Sugar 1kg,27,57
+2025-03-30,Sunflower Oil 1L,38,98
+2025-03-30,Milk 500ml,27,27
+2025-03-30,Butter 200g,19,110
+2025-03-30,Cheese 200g,32,110
+2025-03-30,Curd 500g,25,90
+2025-03-30,Tea 250g,28,142
+2025-03-30,Coffee 200g,49,41
+2025-03-30,Eggs (12),8,88
+2025-03-30,Bread,15,27
+2025-03-30,Bun Pack,40,38
+2025-03-30,Tomato Ketchup,31,32
+2025-03-30,Salt 1kg,23,28
+2025-03-30,Poha 1kg,37,40
+2025-03-30,Cornflakes 500g,21,25
+2025-03-30,Atta 5kg,33,170
+2025-03-30,Dal 1kg,9,31
+2025-03-30,Chana 1kg,27,142
+2025-03-30,Rajma 1kg,10,98
+2025-03-30,Soap,32,44
+2025-03-30,Shampoo,22,56
+2025-03-30,Toothpaste,25,56
+2025-03-30,Toothbrush,9,142
+2025-03-30,Facewash,18,72
+2025-03-30,Detergent,7,92
+2025-03-30,Phenyl,24,32
+2025-03-30,Room Freshener,32,92
+2025-03-30,Biscuits,52,25
+2025-03-30,Namkeen,21,35
+2025-03-30,Maggie Noodles,4,10
+2025-03-30,Chips Packet,19,14
+2025-03-30,Juice 1L,3,45
+2025-03-30,Cold Drink 1.25L,44,48
+2025-03-30,Peanut Butter 340g,30,60
+2025-03-30,Chocolates Bar,32,41
+2025-03-30,Ice Cream 500ml,11,98
+2025-03-30,Paneer 200g,33,90
+2025-03-30,Mushroom pack,30,90
+2025-03-30,Green Peas 500g,45,40
+2025-03-30,Onion 1kg,36,90
+2025-03-30,Potato 1kg,19,60
+2025-03-30,Tomato 1kg,35,32
+2025-03-30,Cauliflower,23,90
+2025-03-30,Carrot 1kg,41,32
+2025-03-30,Apple 1kg,20,60
+2025-03-30,Banana Dozen,7,90
+2025-03-30,Orange 1kg,24,22
+2025-03-30,Pineapple,33,110
+2025-03-30,Papaya 1kg,5,60
